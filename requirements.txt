@@ -1,0 +1,15 @@
+# Everything the app needs, for Python 3.12
+
+# Linux (the free Streamlit server): CPU builds of PyTorch, without the large GPU files
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux"
+torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.2%2Bcpu-py3-none-manylinux_2_28_x86_64.whl ; sys_platform == "linux"
+
+# Windows and Mac
+torch==2.16.0 ; sys_platform != "linux"
+torchvision==0.29.2 ; sys_platform != "linux"
+
+numpy==2.5.5
+pandas==3.1.2
+pillow==13.0.0
+matplotlib==3.11.2
+streamlit==1.69.0

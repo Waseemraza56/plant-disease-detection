@@ -1,0 +1,5 @@
+# Training, notebooks and tests
+-r requirements.txt
+scikit-learn==1.10.0
+ipykernel==7.4.0
+pytest==9.2.0

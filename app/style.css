@@ -1,0 +1,111 @@
+/* top banner */
+.stMainBlockContainer { padding-top: 64px; }
+.hero {
+  background: radial-gradient(circle at 88% 15%, #6FB548 0%, transparent 45%),
+              linear-gradient(135deg, #12351F, #2F7D3B);
+  color: #FFFFFF;
+  border-radius: 24px;
+  padding: 28px 32px;
+}
+.hero h1 { color: #FFFFFF; font-size: 44px; line-height: 1.1; margin: 0 0 8px; padding: 0; }
+.hero p { font-size: 18px; margin: 0; max-width: 440px; color: #E3F0DC; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.chip { background: rgba(255, 255, 255, 0.16); border-radius: 14px; padding: 8px 16px; font-size: 14px; }
+.chip b { display: block; font-size: 22px; line-height: 1.2; }
+
+/* photo with a scan line */
+.st-key-photo { position: relative; overflow: hidden; border-radius: 20px; }
+.st-key-photo::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: -30%;
+  height: 30%;
+  background: linear-gradient(transparent, rgba(160, 235, 110, 0.65));
+  animation: scan 1.2s ease-in-out 2;
+}
+@keyframes scan { to { top: 100%; } }
+
+/* result card */
+.card {
+  --tone: #2F7D3B;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 8px 28px rgba(28, 43, 31, 0.10);
+  animation: rise 0.6s ease-out;
+}
+.card.sick { --tone: #B8452A; }
+.card.unsure { --tone: #946200; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+.top { display: flex; align-items: center; gap: 18px; }
+.plant { font-size: 16px; color: #56655A; }
+.name { font-size: 25px; font-weight: 700; line-height: 1.2; color: var(--tone); }
+
+/* confidence ring */
+.ring {
+  flex: none;
+  width: 92px; height: 92px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--tone);
+  background: radial-gradient(#FFFFFF 59%, transparent 60%),
+              conic-gradient(var(--tone) var(--share), #E3ECD6 0);
+  animation: pop 0.7s ease-out;
+}
+@keyframes pop { from { transform: scale(0.4) rotate(-120deg); } }
+
+/* top 3 bars */
+.guess { margin-top: 16px; font-size: 15px; }
+.guess div { display: flex; justify-content: space-between; gap: 12px; }
+.bar { height: 10px; margin-top: 6px; border-radius: 5px; background: #E3ECD6; overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 5px; background: var(--tone); animation: grow 1s ease-out; }
+@keyframes grow { from { width: 0; } }
+.tip { margin-top: 18px; padding: 12px 16px; border-radius: 14px; background: #F4F7EE; font-size: 15px; }
+
+/* sample photos */
+.st-key-samples img { transition: transform 0.25s; }
+.st-key-samples img:hover { transform: scale(1.05); }
+
+@media (max-width: 640px) {
+  .hero { padding: 26px 22px; }
+  .hero h1 { font-size: 34px; }
+  .st-key-samples .stColumn { min-width: 40%; flex: 1 1 40%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .ring, .bar span { animation: none; }
+  .st-key-photo::after { display: none; }
+}
+
+
+/* falling leaves in the banner */
+.hero { position: relative; overflow: hidden; }
+.hero h1, .hero p, .chips { position: relative; z-index: 1; }
+.leaf { position: absolute; top: -50px; font-size: 30px; animation: fall 9s linear infinite; }
+.leaf:nth-of-type(1) { right: 6%; }
+.leaf:nth-of-type(2) { right: 16%; font-size: 22px; animation-delay: -3s; }
+.leaf:nth-of-type(3) { right: 25%; font-size: 36px; animation-delay: -6s; }
+.leaf:nth-of-type(4) { right: 11%; font-size: 24px; animation-delay: -7.5s; }
+@keyframes fall { to { transform: translate(-60px, 380px) rotate(300deg); } }
+
+/* how it works */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.step { background: #FFFFFF; color: #1C2B1F; border-radius: 20px; padding: 20px; transition: transform 0.25s, box-shadow 0.25s; }
+.step:hover { transform: translateY(-6px); box-shadow: 0 10px 26px rgba(28, 43, 31, 0.14); }
+.step i { font-style: normal; font-size: 34px; }
+.step b { display: block; font-size: 18px; margin: 8px 0 4px; }
+
+/* buttons, upload box and card text */
+.card { color: #1C2B1F; }
+.stButton button { transition: transform 0.2s; }
+.stButton button:hover { transform: translateY(-3px); }
+[data-testid="stFileUploaderDropzone"] { border: 2px dashed #2F7D3B; padding: 28px; }
+
+@media (max-width: 640px) {
+  .steps { grid-template-columns: 1fr; }
+  .leaf { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .leaf { display: none; } }
+

@@ -1,0 +1,237 @@
+photo,real,guess,sure,right,in_top3
+Apple Scab Leaf/001.jpg,Apple___Apple_scab,Apple___Apple_scab,0.8050112128257751,True,True
+Apple Scab Leaf/002.jpg,Apple___Apple_scab,Tomato___Septoria_leaf_spot,0.3012915551662445,False,False
+Apple Scab Leaf/003.jpg,Apple___Apple_scab,Apple___Apple_scab,0.6899383068084717,True,True
+Apple Scab Leaf/004.jpg,Apple___Apple_scab,Potato___Early_blight,0.43757733702659607,False,True
+Apple Scab Leaf/005.jpg,Apple___Apple_scab,Apple___Apple_scab,0.2478681057691574,True,True
+Apple Scab Leaf/006.jpg,Apple___Apple_scab,Blueberry___healthy,0.32831457257270813,False,False
+Apple Scab Leaf/007.jpg,Apple___Apple_scab,Apple___Apple_scab,0.8452828526496887,True,True
+Apple Scab Leaf/008.jpg,Apple___Apple_scab,Apple___Apple_scab,0.8733711838722229,True,True
+Apple Scab Leaf/009.jpg,Apple___Apple_scab,Apple___Apple_scab,0.8577101230621338,True,True
+Apple Scab Leaf/010.jpg,Apple___Apple_scab,Soybean___healthy,0.5800768733024597,False,True
+Apple leaf/011.jpg,Apple___healthy,Blueberry___healthy,0.17720070481300354,False,True
+Apple leaf/012.jpg,Apple___healthy,"Pepper,_bell___healthy",0.3935304582118988,False,True
+Apple leaf/013.jpg,Apple___healthy,Apple___healthy,0.9117361307144165,True,True
+Apple leaf/014.jpg,Apple___healthy,Apple___healthy,0.8946918845176697,True,True
+Apple leaf/015.jpg,Apple___healthy,Raspberry___healthy,0.2227495014667511,False,False
+Apple leaf/016.jpg,Apple___healthy,Blueberry___healthy,0.5173070430755615,False,True
+Apple leaf/017.jpg,Apple___healthy,Apple___healthy,0.9610044956207275,True,True
+Apple leaf/018.jpg,Apple___healthy,Apple___healthy,0.8598911762237549,True,True
+Apple leaf/019.jpg,Apple___healthy,Apple___healthy,0.5934968590736389,True,True
+Apple rust leaf/020.jpg,Apple___Cedar_apple_rust,Apple___Apple_scab,0.46676021814346313,False,False
+Apple rust leaf/021.jpg,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.9570255279541016,True,True
+Apple rust leaf/022.jpg,Apple___Cedar_apple_rust,Grape___Black_rot,0.4196840524673462,False,True
+Apple rust leaf/023.jpg,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.15310941636562347,True,True
+Apple rust leaf/024.jpg,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.7984886765480042,True,True
+Apple rust leaf/025.jpg,Apple___Cedar_apple_rust,Apple___Apple_scab,0.5476677417755127,False,True
+Apple rust leaf/026.jpg,Apple___Cedar_apple_rust,Apple___Apple_scab,0.4746829867362976,False,True
+Apple rust leaf/027.jpg,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.6317331790924072,True,True
+Apple rust leaf/028.jpg,Apple___Cedar_apple_rust,Apple___Apple_scab,0.3607162833213806,False,True
+Apple rust leaf/029.jpg,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,0.9687405228614807,True,True
+Bell_pepper leaf/039.jpg,"Pepper,_bell___healthy",Soybean___healthy,0.339714378118515,False,True
+Bell_pepper leaf/040.jpg,"Pepper,_bell___healthy",Tomato___Late_blight,0.18539263308048248,False,False
+Bell_pepper leaf/041.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8523988723754883,True,True
+Bell_pepper leaf/042.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8620865941047668,True,True
+Bell_pepper leaf/043.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8441240191459656,True,True
+Bell_pepper leaf/044.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8786912560462952,True,True
+Bell_pepper leaf/045.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8907430171966553,True,True
+Bell_pepper leaf/046.jpg,"Pepper,_bell___healthy","Pepper,_bell___healthy",0.8631823658943176,True,True
+Bell_pepper leaf spot/030.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.6954388618469238,True,True
+Bell_pepper leaf spot/031.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.59563148021698,True,True
+Bell_pepper leaf spot/032.jpg,"Pepper,_bell___Bacterial_spot",Tomato___Septoria_leaf_spot,0.7461615204811096,False,True
+Bell_pepper leaf spot/033.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.6662777662277222,True,True
+Bell_pepper leaf spot/034.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.31775951385498047,True,True
+Bell_pepper leaf spot/035.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.5106616616249084,True,True
+Bell_pepper leaf spot/036.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.853607177734375,True,True
+Bell_pepper leaf spot/037.jpg,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",0.7593389749526978,True,True
+Bell_pepper leaf spot/038.jpg,"Pepper,_bell___Bacterial_spot",Tomato___Septoria_leaf_spot,0.41344988346099854,False,True
+Blueberry leaf/047.jpg,Blueberry___healthy,Blueberry___healthy,0.4168890416622162,True,True
+Blueberry leaf/048.jpg,Blueberry___healthy,Blueberry___healthy,0.36524078249931335,True,True
+Blueberry leaf/049.jpg,Blueberry___healthy,Blueberry___healthy,0.8507345914840698,True,True
+Blueberry leaf/050.jpg,Blueberry___healthy,Blueberry___healthy,0.648840606212616,True,True
+Blueberry leaf/051.jpg,Blueberry___healthy,Blueberry___healthy,0.5115478038787842,True,True
+Blueberry leaf/052.jpg,Blueberry___healthy,Blueberry___healthy,0.8173730373382568,True,True
+Blueberry leaf/053.jpg,Blueberry___healthy,Blueberry___healthy,0.7110548615455627,True,True
+Blueberry leaf/054.jpg,Blueberry___healthy,Apple___healthy,0.7421787977218628,False,True
+Blueberry leaf/055.jpg,Blueberry___healthy,Blueberry___healthy,0.8209285736083984,True,True
+Blueberry leaf/056.jpg,Blueberry___healthy,Blueberry___healthy,0.6690025329589844,True,True
+Blueberry leaf/057.jpg,Blueberry___healthy,Blueberry___healthy,0.7001990079879761,True,True
+Cherry leaf/058.jpg,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.8971806764602661,True,True
+Cherry leaf/059.jpg,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.5194863080978394,True,True
+Cherry leaf/060.jpg,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.972781240940094,True,True
+Cherry leaf/061.jpg,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.9415057301521301,True,True
+Cherry leaf/062.jpg,Cherry_(including_sour)___healthy,Apple___healthy,0.701469898223877,False,False
+Cherry leaf/063.jpg,Cherry_(including_sour)___healthy,Blueberry___healthy,0.5638077259063721,False,False
+Cherry leaf/064.jpg,Cherry_(including_sour)___healthy,Apple___healthy,0.2860947549343109,False,True
+Cherry leaf/065.jpg,Cherry_(including_sour)___healthy,Cherry_(including_sour)___healthy,0.6018101572990417,True,True
+Cherry leaf/066.jpg,Cherry_(including_sour)___healthy,Blueberry___healthy,0.36551356315612793,False,True
+Cherry leaf/067.jpg,Cherry_(including_sour)___healthy,Blueberry___healthy,0.6650813221931458,False,True
+Corn Gray leaf spot/068.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8757546544075012,False,True
+Corn Gray leaf spot/069.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9931812882423401,False,True
+Corn Gray leaf spot/070.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.541053295135498,True,True
+Corn Gray leaf spot/071.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8529896140098572,False,True
+Corn leaf blight/072.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.970119833946228,True,True
+Corn leaf blight/073.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6435841917991638,False,True
+Corn leaf blight/074.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.3866267800331116,True,True
+Corn leaf blight/075.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9413967132568359,True,True
+Corn leaf blight/076.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5741809010505676,False,True
+Corn leaf blight/077.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9522684216499329,True,True
+Corn leaf blight/078.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.7295798063278198,True,True
+Corn leaf blight/079.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.8557673692703247,True,True
+Corn leaf blight/080.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.868903398513794,True,True
+Corn leaf blight/081.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.4063558280467987,False,True
+Corn leaf blight/082.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.39328011870384216,False,True
+Corn leaf blight/083.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6979407072067261,False,True
+Corn rust leaf/084.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9561241865158081,True,True
+Corn rust leaf/085.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.4463581144809723,True,True
+Corn rust leaf/086.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.9117100834846497,True,True
+Corn rust leaf/087.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4423065483570099,False,False
+Corn rust leaf/088.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8038318753242493,True,True
+Corn rust leaf/089.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.5163813233375549,True,True
+Corn rust leaf/090.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8779455423355103,True,True
+Corn rust leaf/091.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.8974726796150208,True,True
+Corn rust leaf/092.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.7244756817817688,True,True
+Corn rust leaf/093.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Common_rust_,0.3786803185939789,True,True
+Peach leaf/094.jpg,Peach___healthy,Apple___healthy,0.3265863358974457,False,False
+Peach leaf/095.jpg,Peach___healthy,Peach___healthy,0.916956901550293,True,True
+Peach leaf/096.jpg,Peach___healthy,Peach___healthy,0.8543155193328857,True,True
+Peach leaf/097.jpg,Peach___healthy,Peach___healthy,0.3848989009857178,True,True
+Peach leaf/098.jpg,Peach___healthy,Peach___healthy,0.6364254355430603,True,True
+Peach leaf/099.jpg,Peach___healthy,Peach___healthy,0.8473265171051025,True,True
+Peach leaf/100.jpg,Peach___healthy,Cherry_(including_sour)___healthy,0.894655168056488,False,True
+Peach leaf/101.jpg,Peach___healthy,Peach___healthy,0.677245020866394,True,True
+Peach leaf/102.jpg,Peach___healthy,Peach___healthy,0.7343949675559998,True,True
+Potato leaf early blight/103.jpg,Potato___Early_blight,Potato___Late_blight,0.4349593222141266,False,True
+Potato leaf early blight/104.jpg,Potato___Early_blight,Potato___Late_blight,0.8154759407043457,False,True
+Potato leaf early blight/105.jpg,Potato___Early_blight,Potato___Early_blight,0.7137069702148438,True,True
+Potato leaf early blight/106.jpg,Potato___Early_blight,Tomato___Early_blight,0.573540985584259,False,True
+Potato leaf early blight/107.jpg,Potato___Early_blight,Potato___Early_blight,0.8319010138511658,True,True
+Potato leaf early blight/108.jpg,Potato___Early_blight,Potato___Late_blight,0.5006217956542969,False,True
+Potato leaf early blight/109.jpg,Potato___Early_blight,Potato___Early_blight,0.8372632265090942,True,True
+Potato leaf early blight/110.jpg,Potato___Early_blight,Potato___Late_blight,0.8907254934310913,False,True
+Potato leaf late blight/111.jpg,Potato___Late_blight,Potato___Early_blight,0.8633961081504822,False,True
+Potato leaf late blight/112.jpg,Potato___Late_blight,Tomato___Late_blight,0.31158286333084106,False,True
+Potato leaf late blight/113.jpg,Potato___Late_blight,Potato___Late_blight,0.7843504548072815,True,True
+Potato leaf late blight/114.jpg,Potato___Late_blight,Tomato___Late_blight,0.645469605922699,False,False
+Potato leaf late blight/115.jpg,Potato___Late_blight,Potato___Late_blight,0.6118161678314209,True,True
+Potato leaf late blight/116.jpg,Potato___Late_blight,Potato___Late_blight,0.893523633480072,True,True
+Potato leaf late blight/117.jpg,Potato___Late_blight,Potato___Late_blight,0.38354361057281494,True,True
+Potato leaf late blight/118.jpg,Potato___Late_blight,Potato___Early_blight,0.3546753227710724,False,True
+Raspberry leaf/119.jpg,Raspberry___healthy,Raspberry___healthy,0.8290103077888489,True,True
+Raspberry leaf/120.jpg,Raspberry___healthy,Raspberry___healthy,0.8937198519706726,True,True
+Raspberry leaf/121.jpg,Raspberry___healthy,Raspberry___healthy,0.9775036573410034,True,True
+Raspberry leaf/122.jpg,Raspberry___healthy,Raspberry___healthy,0.8428508639335632,True,True
+Raspberry leaf/123.jpg,Raspberry___healthy,Raspberry___healthy,0.6552775502204895,True,True
+Raspberry leaf/124.jpg,Raspberry___healthy,Raspberry___healthy,0.9492284655570984,True,True
+Raspberry leaf/125.jpg,Raspberry___healthy,Raspberry___healthy,0.6736385226249695,True,True
+Soyabean leaf/126.jpg,Soybean___healthy,Soybean___healthy,0.3705846667289734,True,True
+Soyabean leaf/127.jpg,Soybean___healthy,Soybean___healthy,0.9756128191947937,True,True
+Soyabean leaf/128.jpg,Soybean___healthy,Soybean___healthy,0.6464118361473083,True,True
+Soyabean leaf/129.jpg,Soybean___healthy,Soybean___healthy,0.7955242991447449,True,True
+Soyabean leaf/130.jpg,Soybean___healthy,Blueberry___healthy,0.29558268189430237,False,True
+Soyabean leaf/131.jpg,Soybean___healthy,Soybean___healthy,0.8504214286804199,True,True
+Soyabean leaf/132.jpg,Soybean___healthy,Soybean___healthy,0.8808137774467468,True,True
+Soyabean leaf/133.jpg,Soybean___healthy,Soybean___healthy,0.9591235518455505,True,True
+Squash Powdery mildew leaf/134.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8671781420707703,True,True
+Squash Powdery mildew leaf/135.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.3672400712966919,True,True
+Squash Powdery mildew leaf/136.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8769934177398682,True,True
+Squash Powdery mildew leaf/137.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8299622535705566,True,True
+Squash Powdery mildew leaf/138.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8849539756774902,True,True
+Squash Powdery mildew leaf/139.jpg,Squash___Powdery_mildew,Squash___Powdery_mildew,0.8075792789459229,True,True
+Strawberry leaf/140.jpg,Strawberry___healthy,Strawberry___healthy,0.9497374296188354,True,True
+Strawberry leaf/141.jpg,Strawberry___healthy,Strawberry___healthy,0.9715466499328613,True,True
+Strawberry leaf/142.jpg,Strawberry___healthy,Strawberry___healthy,0.8756968379020691,True,True
+Strawberry leaf/143.jpg,Strawberry___healthy,Strawberry___healthy,0.958659291267395,True,True
+Strawberry leaf/144.jpg,Strawberry___healthy,Strawberry___healthy,0.7872551083564758,True,True
+Strawberry leaf/145.jpg,Strawberry___healthy,Strawberry___healthy,0.9535441398620605,True,True
+Strawberry leaf/146.jpg,Strawberry___healthy,Strawberry___healthy,0.9258936047554016,True,True
+Strawberry leaf/147.jpg,Strawberry___healthy,Strawberry___healthy,0.9182879328727722,True,True
+Tomato Early blight leaf/148.jpg,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.13025015592575073,False,True
+Tomato Early blight leaf/149.jpg,Tomato___Early_blight,Tomato___Late_blight,0.404865562915802,False,True
+Tomato Early blight leaf/150.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8983542323112488,True,True
+Tomato Early blight leaf/151.jpg,Tomato___Early_blight,Tomato___Late_blight,0.35959392786026,False,True
+Tomato Early blight leaf/152.jpg,Tomato___Early_blight,Potato___Early_blight,0.34193137288093567,False,True
+Tomato Early blight leaf/153.jpg,Tomato___Early_blight,Tomato___Early_blight,0.8495844006538391,True,True
+Tomato Early blight leaf/154.jpg,Tomato___Early_blight,Potato___Early_blight,0.7522138357162476,False,True
+Tomato Early blight leaf/155.jpg,Tomato___Early_blight,Tomato___Late_blight,0.2501239776611328,False,True
+Tomato Early blight leaf/156.jpg,Tomato___Early_blight,Tomato___Early_blight,0.6919787526130676,True,True
+Tomato Septoria leaf spot/157.jpg,Tomato___Septoria_leaf_spot,Tomato___Leaf_Mold,0.29170504212379456,False,True
+Tomato Septoria leaf spot/158.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.6329550743103027,True,True
+Tomato Septoria leaf spot/159.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.9670817255973816,True,True
+Tomato Septoria leaf spot/160.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.531101405620575,False,True
+Tomato Septoria leaf spot/161.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.7738835215568542,True,True
+Tomato Septoria leaf spot/162.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.6427204012870789,True,True
+Tomato Septoria leaf spot/163.jpg,Tomato___Septoria_leaf_spot,Tomato___Bacterial_spot,0.540776252746582,False,True
+Tomato Septoria leaf spot/164.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.3752654194831848,True,True
+Tomato Septoria leaf spot/165.jpg,Tomato___Septoria_leaf_spot,Tomato___Bacterial_spot,0.2930959463119507,False,False
+Tomato Septoria leaf spot/166.jpg,Tomato___Septoria_leaf_spot,Tomato___Bacterial_spot,0.3147541880607605,False,True
+Tomato Septoria leaf spot/167.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.7046638131141663,True,True
+Tomato leaf/203.jpg,Tomato___healthy,Tomato___healthy,0.9040811061859131,True,True
+Tomato leaf/204.jpg,Tomato___healthy,Tomato___Tomato_mosaic_virus,0.7257865071296692,False,True
+Tomato leaf/205.jpg,Tomato___healthy,Tomato___healthy,0.47470447421073914,True,True
+Tomato leaf/206.jpg,Tomato___healthy,"Pepper,_bell___healthy",0.7546884417533875,False,True
+Tomato leaf/207.jpg,Tomato___healthy,Tomato___Leaf_Mold,0.2762471139431,False,True
+Tomato leaf/208.jpg,Tomato___healthy,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.5926074385643005,False,False
+Tomato leaf/209.jpg,Tomato___healthy,Tomato___healthy,0.3550397455692291,True,True
+Tomato leaf/210.jpg,Tomato___healthy,Tomato___healthy,0.9836627244949341,True,True
+Tomato leaf bacterial spot/168.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9289574027061462,False,True
+Tomato leaf bacterial spot/169.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.2275400012731552,False,False
+Tomato leaf bacterial spot/170.jpg,Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.5628942251205444,True,True
+Tomato leaf bacterial spot/171.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.39626210927963257,False,False
+Tomato leaf bacterial spot/172.jpg,Tomato___Bacterial_spot,Soybean___healthy,0.3169257938861847,False,True
+Tomato leaf bacterial spot/173.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7922555804252625,False,True
+Tomato leaf bacterial spot/174.jpg,Tomato___Bacterial_spot,"Pepper,_bell___Bacterial_spot",0.8691723942756653,False,True
+Tomato leaf bacterial spot/175.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.2980608642101288,False,True
+Tomato leaf bacterial spot/176.jpg,Tomato___Bacterial_spot,Tomato___Bacterial_spot,0.7191331386566162,True,True
+Tomato leaf late blight/177.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8057649731636047,True,True
+Tomato leaf late blight/178.jpg,Tomato___Late_blight,Potato___Late_blight,0.5755024552345276,False,True
+Tomato leaf late blight/179.jpg,Tomato___Late_blight,Tomato___Late_blight,0.29275208711624146,True,True
+Tomato leaf late blight/180.jpg,Tomato___Late_blight,Tomato___Early_blight,0.541806697845459,False,True
+Tomato leaf late blight/181.jpg,Tomato___Late_blight,Potato___Late_blight,0.45012205839157104,False,True
+Tomato leaf late blight/182.jpg,Tomato___Late_blight,Tomato___Bacterial_spot,0.21199806034564972,False,True
+Tomato leaf late blight/183.jpg,Tomato___Late_blight,Tomato___Late_blight,0.14034195244312286,True,True
+Tomato leaf late blight/184.jpg,Tomato___Late_blight,Potato___Late_blight,0.42060214281082153,False,True
+Tomato leaf late blight/185.jpg,Tomato___Late_blight,Tomato___Late_blight,0.6334710717201233,True,True
+Tomato leaf late blight/186.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9506268501281738,True,True
+Tomato leaf mosaic virus/187.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9256032705307007,True,True
+Tomato leaf mosaic virus/188.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.5685638785362244,True,True
+Tomato leaf mosaic virus/189.jpg,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.7327967882156372,False,True
+Tomato leaf mosaic virus/190.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.9567531943321228,True,True
+Tomato leaf mosaic virus/191.jpg,Tomato___Tomato_mosaic_virus,"Pepper,_bell___healthy",0.3948201537132263,False,True
+Tomato leaf mosaic virus/192.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.18427276611328125,True,True
+Tomato leaf mosaic virus/193.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.419393926858902,True,True
+Tomato leaf mosaic virus/194.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.6770963668823242,False,False
+Tomato leaf mosaic virus/195.jpg,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,0.5485119819641113,True,True
+Tomato leaf mosaic virus/196.jpg,Tomato___Tomato_mosaic_virus,Tomato___healthy,0.23132237792015076,False,True
+Tomato leaf yellow virus/197.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8971607089042664,True,True
+Tomato leaf yellow virus/198.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,"Pepper,_bell___healthy",0.1456584930419922,False,True
+Tomato leaf yellow virus/199.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.6836563348770142,True,True
+Tomato leaf yellow virus/200.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.8762468099594116,True,True
+Tomato leaf yellow virus/201.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.3184041976928711,True,True
+Tomato leaf yellow virus/202.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Septoria_leaf_spot,0.41288846731185913,False,True
+Tomato mold leaf/211.jpg,Tomato___Leaf_Mold,"Pepper,_bell___healthy",0.1299586296081543,False,False
+Tomato mold leaf/212.jpg,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.16685624420642853,True,True
+Tomato mold leaf/213.jpg,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.2975635826587677,False,False
+Tomato mold leaf/214.jpg,Tomato___Leaf_Mold,"Pepper,_bell___Bacterial_spot",0.48476549983024597,False,False
+Tomato mold leaf/215.jpg,Tomato___Leaf_Mold,Tomato___Leaf_Mold,0.2805512845516205,True,True
+Tomato mold leaf/216.jpg,Tomato___Leaf_Mold,Tomato___Bacterial_spot,0.396469384431839,False,False
+grape leaf/225.jpg,Grape___healthy,Grape___healthy,0.45791515707969666,True,True
+grape leaf/226.jpg,Grape___healthy,Grape___healthy,0.5858110189437866,True,True
+grape leaf/227.jpg,Grape___healthy,Grape___healthy,0.8160167932510376,True,True
+grape leaf/228.jpg,Grape___healthy,Grape___healthy,0.35005927085876465,True,True
+grape leaf/229.jpg,Grape___healthy,Grape___healthy,0.8549045324325562,True,True
+grape leaf/230.jpg,Grape___healthy,Grape___healthy,0.8733693957328796,True,True
+grape leaf/231.jpg,Grape___healthy,Grape___healthy,0.9673325419425964,True,True
+grape leaf/232.jpg,Grape___healthy,Grape___healthy,0.9759266972541809,True,True
+grape leaf/233.jpg,Grape___healthy,Grape___healthy,0.9640531539916992,True,True
+grape leaf/234.jpg,Grape___healthy,Grape___healthy,0.9399836659431458,True,True
+grape leaf/235.jpg,Grape___healthy,Grape___healthy,0.8578002452850342,True,True
+grape leaf/236.jpg,Grape___healthy,Grape___healthy,0.9117922186851501,True,True
+grape leaf black rot/217.jpg,Grape___Black_rot,Grape___Black_rot,0.8133952617645264,True,True
+grape leaf black rot/218.jpg,Grape___Black_rot,Grape___Black_rot,0.5330968499183655,True,True
+grape leaf black rot/219.jpg,Grape___Black_rot,Grape___Black_rot,0.4882238805294037,True,True
+grape leaf black rot/220.jpg,Grape___Black_rot,Grape___Black_rot,0.859776496887207,True,True
+grape leaf black rot/221.jpg,Grape___Black_rot,Grape___Black_rot,0.5491052269935608,True,True
+grape leaf black rot/222.jpg,Grape___Black_rot,Grape___Black_rot,0.98701012134552,True,True
+grape leaf black rot/223.jpg,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.6016511917114258,False,True
+grape leaf black rot/224.jpg,Grape___Black_rot,Grape___healthy,0.5864313840866089,False,True

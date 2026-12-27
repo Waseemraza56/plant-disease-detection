@@ -1,0 +1,18 @@
+# Virtual environment (too big; anyone can recreate it)
+.venv/
+
+# Python, Jupyter and test caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# First model, trained on lab photos only: the app does not need it
+models/leaf_model.pt
+
+# Dataset downloads (see data/README.md)
+*.zip
+
+# Secrets: NEVER upload keys or passwords
+.streamlit/secrets.toml
+.env
