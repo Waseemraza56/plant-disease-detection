@@ -2,6 +2,8 @@
 
 Show it a photo of a leaf. It names the plant and the disease, says how sure it is, and marks the part of the photo it looked at. It knows 38 leaf conditions of 14 plants.
 
+**🚀 Live app: [leaf-doctor-waseem.streamlit.app](https://leaf-doctor-waseem.streamlit.app)**
+
 ![Leaf Doctor home screen](images/app_home.png)
 
 ## What I found
